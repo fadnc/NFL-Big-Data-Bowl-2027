@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ordered entry and exit · synthetic path" viewBox="0 0 760 280" font-family="system-ui, sans-serif">
+  <rect width="100%" height="100%" rx="14" fill="#f5f8f8"/>
+  <text x="34" y="44" font-size="23" font-weight="650" fill="#173b40">Ordered entry and exit · synthetic path</text>
+  <path d="M66 102 H230 Q298 102 340 138 L450 220 Q484 246 538 246 H700" fill="none" stroke="#187466" stroke-width="6" stroke-linecap="round"/><circle cx="318" cy="122" r="8" fill="#135b52"/><circle cx="480" cy="237" r="8" fill="#b65330"/><g fill="#173b40" font-size="16"><text x="65" y="88">Approach</text><text x="282" y="88">Entry anchor</text><text x="385" y="146">Middle leg</text><text x="457" y="207">Exit anchor</text><text x="619" y="231">Run out</text></g>
+</svg>

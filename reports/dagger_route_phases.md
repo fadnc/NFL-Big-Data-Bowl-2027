@@ -17,7 +17,7 @@ The same 88 Dagger Route Left attempts were screened independently of the earlie
 
 Use seven-sample cubic Savitzky–Golay derivatives and the inherited contiguous segment and speed-floor rules. Take local maxima of signed heading changes over 0.4 s, with absolute angle at least 20 degrees and an 11-frame edge guard. Pair opposite signs 1.3–3.5 s apart. Between the turns, require at least three consecutive supported samples within 15 degrees of that interior's median heading. Choose the largest summed turn angle. If a pair within 90% of the top score places either anchor more than two samples away, leave that phase unassigned. This rule is rotation-invariant and does not require assuming the sign convention of the field axes.
 
-[Example phase traces](../figures/dagger_route_phases.png) show assigned and unresolved attempts.
+Example phase traces (local file `figures/dagger_route_phases.png`) show assigned and unresolved attempts.
 
 ## Sensitivity
 

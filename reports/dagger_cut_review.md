@@ -15,16 +15,16 @@ Frozen inputs are the 88 strict-cohort Dagger Route Left attempts and the cut-wi
 | 2 | 78 | 75 |
 | 3 | 78 | 75 |
 
-[Flagged trajectory panels](../figures/dagger_cut_review.png) show the SG 7 baseline window and candidate centers from the other smoothers on the same position trace. Missing markers indicate no qualifying alternate anchor.
+Flagged trajectory panels (local file `figures/dagger_cut_review.png`) show the SG 7 baseline window and candidate centers from the other smoothers on the same position trace. Missing markers indicate no qualifying alternate anchor.
 
-| Figure case | Player ID | Finite-difference shift (s) | SG 9 shift (s) |
-| --- | --- | --- | --- |
-| 1 | 59278 | — | — |
-| 2 | 57606 | 1.800 | 0.100 |
-| 3 | 57277 | 2.000 | 0.100 |
-| 4 | 57263 | 1.700 | 0.000 |
-| 5 | 55934 | 1.800 | 1.800 |
-| 6 | 56042 | 0.100 | 2.100 |
+| Figure case | Finite-difference shift (s) | SG 9 shift (s) |
+| --- | --- | --- |
+| 1 | — | — |
+| 2 | 1.800 | 0.100 |
+| 3 | 2.000 | 0.100 |
+| 4 | 1.700 | 0.000 |
+| 5 | 1.800 | 1.800 |
+| 6 | 0.100 | 2.100 |
 
 Treat the retained group as an agreement-screened subset. Agreement cannot establish the intended route break. Keep excluded attempts in the audit and compare coverage and findings with the unscreened 84-attempt baseline before any outcome analysis. Do not choose a window or cutoff based on its NFL association.
 

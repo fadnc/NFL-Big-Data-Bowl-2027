@@ -18,7 +18,7 @@ Intervals are 95% percentile intervals from 5,000 bootstrap draws that resample 
 
 ## Independent review
 
-The [review packet](../figures/dagger_second_review_packet.pdf) contains 25 shuffled trajectories with an unclear exit or a visual-to-detector discrepancy greater than four frames. It shows raw positions and frame numbers. The case key is stored separately. Independent annotations are pending.
+The review packet (local file `figures/dagger_second_review_packet.pdf`) contains 25 shuffled trajectories with an unclear exit or a visual-to-detector discrepancy greater than four frames. It shows raw positions and frame numbers. The case key is stored separately. Independent annotations are pending.
 
 ## Frozen specification for a later 2025 directional check
 

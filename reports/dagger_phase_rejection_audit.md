@@ -20,7 +20,7 @@ The combined relaxation recovered 3 rejected attempts that none of the four indi
 
 Anchor agreement requires both phases to be within two samples of the seven-sample anchors under both alternate derivative methods. Development and 2025 counts apply the previously defined separation opportunity flag after detection. A 1.0 s spacing permits overlap in the inclusive baseline phase windows and is a coverage diagnostic.
 
-The [trajectory panels](../figures/dagger_rejected_trajectories.png) show one recovered attempt per successful individual change, preferring an example with alternate-smoother agreement, and the first unresolved attempt. Entry and exit labels mark the candidate anchors. The panels and agreement counts are descriptive and lack independent route-phase labels.
+The trajectory panels (local file `figures/dagger_rejected_trajectories.png`) show one recovered attempt per successful individual change, preferring an example with alternate-smoother agreement, and the first unresolved attempt. Entry and exit labels mark the candidate anchors. The panels and agreement counts are descriptive and lack independent route-phase labels.
 
 ## Interpretation
 

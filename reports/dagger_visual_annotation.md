@@ -18,7 +18,7 @@ A timing match falls within four frames (0.4 s) of the corresponding visual mark
 
 The **15°** rule was selected for descriptive comparison. The comparison uses the same annotated cohort used for rule selection.
 
-[Trajectory examples](../figures/dagger_visual_annotation.png) show the visual marks and detector centers after scoring.
+Trajectory examples (local file `figures/dagger_visual_annotation.png`) show the visual marks and detector centers after scoring.
 
 ## Descriptive NFL comparison
 

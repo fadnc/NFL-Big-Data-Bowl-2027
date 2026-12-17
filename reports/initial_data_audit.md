@@ -4,7 +4,7 @@ Day 1 of the NFL Big Data Bowl 2027 research roadmap, December 8, 2026.
 
 ## Inventory and duplicate records
 
-Scanned 9 CSVs recursively under `data/`. They contain 23,434,208 rows across files and occupy 2,306,796,939 bytes (2.148 GiB). Other entries are zero-byte scaffold files (`data/external/.gitkeep`, `data/interim/.gitkeep`, `data/processed/.gitkeep`, `data/raw/.gitkeep`). The row total sums tables with different grains. Polars streaming independently reproduced all nine row counts and all headers.
+Scanned 9 CSVs recursively under `data/`. They contain 23,434,208 rows across files and occupy 2,306,796,939 bytes (2.148 GiB). The row total sums tables with different grains. Polars streaming independently reproduced all nine row counts and all headers.
 
 | Dataset under data/ | Bytes | Rows | Columns | Exact duplicate groups | Excess duplicate rows |
 | --- | --- | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ Scanned 9 CSVs recursively under `data/`. They contain 23,434,208 rows across fi
 | `player_play.csv` | BIGINT (22), VARCHAR (15), TIME (1), DOUBLE (18), BOOLEAN (8) | 45 | 0 |
 | `players.csv` | BIGINT (5), VARCHAR (4), DATE (1) | 3 | 194 |
 
-The [data dictionary](../research/data_dictionary.md) lists every column in source order with its inferred type, missing count and cast failures. The [notebook](../notebooks/01_data_audit.ipynb) shows sample records. Missingness includes CSV empty fields, literal `NA`, and SQL NULL. The audit leaves all source values intact. Some missing fields may reflect applicability to a role or event, which requires documentation.
+The [data dictionary](../research/data_dictionary.md) lists every column in source order with its inferred type, missing count and cast failures. The [notebook](../notebooks/01_data_audit.ipynb) shows sample records when run with authorized local inputs. Missingness includes CSV empty fields, literal `NA`, and SQL NULL. The audit leaves all source values intact. Some missing fields may reflect applicability to a role or event, which requires documentation.
 
 Game `event` labels are absent in roughly 93% of tracking rows. In Combine results, `three_cone` is missing in 330 of 510 rows, `short_shuttle` in 309, and `vertical` in 72. The one inferred column that failed a full-file type check was `players.birth_date`. All 510 tokens match the `XX-XX-XX` shape. Parsing as day-month-two-digit year succeeded for all 510, versus 214 as month-day-two-digit year. A generic `DATE` cast failed for 194. Day-first encoding is supported by the values. The century convention remains unverified, so keep the original strings.
 

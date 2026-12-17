@@ -1,26 +1,19 @@
 # Research roadmap
 
-December 8–27, 2026. Adjust downstream work if source coverage or competition requirements constrain the analysis.
+The original plan covered December 8–27, 2026. Dates below are planned windows. Status reflects repository evidence. The objective remains to investigate whether Combine movement transfers to later regular-season performance.
 
-| Date | Research phase | Work |
+| Original window | Work | Actual status |
 | --- | --- | --- |
-| Dec 8 | Competition data audit | Inventory source files and record provenance and access constraints. |
-| Dec 9 | Competition data audit | Audit keys, units, timestamps, cadence, missingness, and duplicates. |
-| Dec 10 | Player linkage and cohort definition | Identify available linking fields and check uniqueness and join cardinality. |
-| Dec 11 | Player linkage and cohort definition | Review unmatched and ambiguous records and document the eligible cohort. |
-| Dec 12 | Tracking signal processing | Inspect time gaps, coordinate conventions, and movement windows. |
-| Dec 13 | Tracking signal processing | Compare smoothing and finite-difference settings with sensitivity checks. |
-| Dec 14 | Physics-based feature engineering | Specify feature formulas, units, window rules, and missing-value behavior. |
-| Dec 15 | Physics-based feature engineering | Prototype metric calculations and check trajectories for numerical artifacts. |
-| Dec 16 | Performance outcomes and validation splits | Verify outcome timing, opportunity measures, and candidate target definitions. |
-| Dec 17 | Performance outcomes and validation splits | Freeze linkage rules, baselines, and player-grouped validation splits. Use a chronological holdout if supported. |
-| Dec 18 | Statistical validation | Assess within-player repeatability where repeated observations are available. |
-| Dec 19 | Statistical validation | Estimate associations and uncertainty with position and opportunity considered. |
-| Dec 20 | Classical machine learning | Fit simple baseline models using fold-local preprocessing. |
-| Dec 21 | Classical machine learning | Compare regularized and tree-based models under the same evaluation design. |
-| Dec 22 | Ablation and sensitivity studies | Ablate feature families on fixed splits and compare against baselines. |
-| Dec 23 | Ablation and sensitivity studies | Check sensitivity to windowing, smoothing, linkage, and cohort choices. |
-| Dec 24 | Visualization and interpretation | Prepare trajectory and cohort coverage figures. |
-| Dec 25 | Visualization and interpretation | Prepare model comparison figures and document uncertainty and limitations. |
-| Dec 26 | Final submission review | Reproduce key outputs from documented inputs and verify submission instructions. |
-| Dec 27 | Final submission review | Assemble final deliverables and submit through the verified competition channel. |
+| Dec 8–9 | Data audit | Complete. Nine local CSVs profiled. Current file sizes rechecked. |
+| Dec 10–11 | Player linkage and cohort definition | Complete. Temporal eligibility, unmatched keys, and position coverage recorded. |
+| Dec 12–13 | Tracking signal processing | Pilot complete for two WR drills. Window and derivative sensitivity recorded. |
+| Dec 14–15 | Physics-based features | Eight candidates implemented. Five additional registry candidates remain proposed. |
+| Dec 16–17 | Outcomes and splits | Complete for first-season WR separation. Eligibility and thresholds documented. |
+| Dec 18–19 | Statistical validation | Exploratory associations, visual review, and the frozen 2025 directional check completed. Human validation pending. |
+| Dec 20–21 | Classical machine learning | Development ridge and shallow-tree feasibility comparisons completed. |
+| Dec 22–23 | Ablation and sensitivity | Completed paired error intervals, window checks, and development stress tests. |
+| Dec 24–25 | Visualization and interpretation | Local figures and coach-facing explanation completed. The portfolio uses synthetic diagrams. |
+| Dec 26–27 | Submission review and delivery | Local rehearsal complete. Track confirmation and Kaggle publication pending. |
+| Future research | Prospective transfer and measurement validation | Pending. Human video labels, repeated drills, route-context controls, and a larger forward cohort. |
+
+[Current status](docs/RESEARCH_STATUS.md) · [Execution flow](docs/FLOW.md)

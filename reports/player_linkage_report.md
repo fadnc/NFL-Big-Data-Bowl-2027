@@ -49,7 +49,7 @@ Use `games.season_type = REG` and `games.season >= draft_year`. The earliest tim
 
 Tracking supplied dates for 1,001/1,002 game records. The first eight digits of game_id parse as a date for 1,002 games. Of pairs with both dates, 776 match, 225 have tracking one day later, and 0 have another difference. The ID date is a diagnostic. The timestamp timezone and kickoff time remain undocumented.
 
-Games absent from both tracking and player-play: `2023100108` (2023 REG, week 4, WAS at PHI).
+Games absent from both tracking and player-play: one 2023 regular-season game.
 
 29,595 NFL tracking streams begin in a calendar year different from the file's season suffix. 0 streams begin outside the earliest game tracking date and its following day. 0 of 6,310 Combine attempt streams contain endpoint years inconsistent with draft_year.
 
@@ -100,7 +100,7 @@ Games absent from both tracking and player-play: `2023100108` (2023 REG, week 4,
 
 With a recorded draft pick, 352/383 players enter the primary cohort. With no recorded pick, 49/127 enter it. Missing pick status is described as recorded missingness.
 
-13 audited players lack both NFL sources. Their nfl_id values are `56363`, `56648`, `57660`, `57743`, `58293`, `58326`, `58374`, `58407`, `58417`, `58455`, `58515`, `58737`, `59000`.
+13 audited players lack both NFL sources.
 
 The audited player universe is the union of IDs supplied by the nine files after filtering Combine observations to PLAYER. 21 players have positive career games active but do not qualify for the primary cohort. Participation rates use that universe, which is already a selected competition sample. No supplied denominator represents all Combine attendees. Missing NFL play or tracking coverage can reflect no appearances, position-specific opportunity, or competition sampling. Observed games and plays count the supplied records, and career totals have an unverified cutoff, so they are retained only to characterize selection. Later draft classes have shorter potential follow-up.
 
@@ -219,4 +219,4 @@ Run the [linkage notebook](../notebooks/02_player_linkage.ipynb) from the reposi
 - `data/interim/player_cohort.parquet` has one row per audited player ID, including flags and counts for exclusion or inclusion.
 - `data/interim/drill_coverage.parquet` has one row per position, drill type, and drill name.
 - `data/interim/player_linkage_summary.parquet` stores exact counts in section, subject, stratum, metric, value format.
-- [Cohort by position](../figures/player_cohort_by_position.png) and [drill coverage](../figures/combine_drill_coverage.png) visualize independent player counts.
+- Cohort by position (local file `figures/player_cohort_by_position.png`) and drill coverage (local file `figures/combine_drill_coverage.png`) visualize independent player counts.

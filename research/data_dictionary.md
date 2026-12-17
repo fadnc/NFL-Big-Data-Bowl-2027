@@ -248,7 +248,7 @@ The [player linkage report](../reports/player_linkage_report.md) documents all f
 | Player metadata, Combine results, career summaries | `nfl_id` is unique in each and all 510 IDs match. `draft_year` agrees where available for the Combine and player records. Career summary time windows remain unverified. |
 | Combine player tracking | Filter to `entity_type = 'PLAYER'` before linking on `(nfl_id, draft_year)`. All 510 players match Combine results and metadata. The parent grain for observation counts is the player. Attempt grain is `(nfl_id, draft_year, event_id, drill_type, drill_name, attempt)`. |
 | Combine ball tracking | `entity_type = 'BALL'` selects 32,095 observations. All 54 ball `nfl_id` tokens overlap player IDs. Treat these as raw entity tokens and keep them out of player linkage. |
-| Games | `game_id` is unique. All observed play and tracking game IDs match. Game `2023100108` appears in metadata without supplied player-play or tracking rows. |
+| Games | `game_id` is unique. All observed play and tracking game IDs match. One game appears in metadata without supplied player-play or tracking rows. |
 | Player-play | `(game_id, play_id, nfl_id)` is unique. Of 314,197 rows, 312,447 match a tracking stream and 1,750 do not. |
 | NFL tracking | `(game_id, play_id, nfl_id, time)` is unique. The three annual files have disjoint game IDs, and their game metadata seasons agree with the file labels. Of 314,944 player-play streams, 2,497 lack a matching player-play row. Aggregate to stream or player grain before any cross-source linkage. |
 

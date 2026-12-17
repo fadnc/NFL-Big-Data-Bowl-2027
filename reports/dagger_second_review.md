@@ -15,7 +15,7 @@ Before seeing the second marks, I set an exploratory release rule of at least 12
 
 Exit review supports opening the 2025 holdout: True.
 
-[Discordant trajectories](../figures/dagger_second_review_disagreements.png) show 5 cases with a paired phase more than four frames apart in either comparison.
+Discordant trajectories (local file `figures/dagger_second_review_disagreements.png`) show 5 cases with a paired phase more than four frames apart in either comparison.
 
 ## Frozen 2025 directional check
 

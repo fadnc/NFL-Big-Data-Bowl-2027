@@ -1,5 +1,6 @@
 """Build the public appendix from the executed research cells."""
 
+import json
 from pathlib import Path
 
 import nbformat
@@ -25,6 +26,18 @@ def portable(code):
 
 
 def main():
+    review_file = ROOT / "data/interim/dagger_review_marks.json"
+    if not review_file.is_file():
+        raise SystemExit("The local Dagger review marks are required. See docs/FLOW.md.")
+    marks = json.loads(review_file.read_text(encoding="utf-8"))
+
+    def inline_marks(code, symbol):
+        prefix = f"{symbol} = json.loads("
+        return "\n".join(
+            f"{symbol} = {marks[symbol]!r}" if line.startswith(prefix) else line
+            for line in code.splitlines()
+        )
+
     nb = nbformat.v4.new_notebook()
     nb.metadata.kernelspec = {"display_name": "Python 3", "language": "python", "name": "python3"}
     nb.cells.append(nbformat.v4.new_markdown_cell(
@@ -80,7 +93,7 @@ windows.sort(*keys).write_parquet(root / "data/interim/dagger_route_phase_window
     add("First-season separation and chronological split",
         source(5).replace("data / filename", "raw_data / filename").replace('data.glob("*.csv")', 'raw_data.glob("*.csv")'),
         source(5, 2).replace('data.glob("*.csv")', 'raw_data.glob("*.csv")'))
-    add("Visual labels and detector selection", source(4, 8))
+    add("Visual labels and detector selection", inline_marks(source(4, 8), "visual_marks"))
     robustness = source(6, 2).replace(
         "review = priority.sample(fraction=1, shuffle=True, seed=20261216).with_row_index(\"packet_case\", offset=1)",
         f"review = pl.DataFrame({{'case': {PACKET_ORDER!r}}}).with_row_index('packet_case', offset=1)"
@@ -88,7 +101,8 @@ windows.sort(*keys).write_parquet(root / "data/interim/dagger_route_phase_window
     )
     if "priority.sample" in robustness:
         raise RuntimeError("The review key must retain its recorded case order.")
-    add("Development robustness and frozen 2025 comparison", robustness, source(6, 3), source(6, 4))
+    add("Development robustness and frozen 2025 comparison", robustness,
+        inline_marks(source(6, 3), "second_marks"), source(6, 4))
     add("Cross-cohort models and paired ablation",
         source(7).replace('data / "combine_results.csv"', 'raw_data / "combine_results.csv"'),
         source(8), source(9))

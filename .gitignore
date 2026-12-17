@@ -1,16 +1,11 @@
-data/
-
-# Datasets and generated artifacts
-!/data/
-/data/*
-!/data/raw/
-!/data/interim/
-!/data/processed/
-!/data/external/
-/data/*/*
-!/data/*/.gitkeep
-/artifacts/*
-!/artifacts/.gitkeep
+# Competition inputs, derivatives, and locally generated submission files
+/data/
+/figures/
+/submission/kaggle_reproducibility.ipynb
+/submission/writeup.md
+/submission/writeup_preview.*
+/PROMPT.md
+/proposal.png
 *.parquet
 *.feather
 *.arrow
@@ -21,6 +16,8 @@ data/
 *.npy
 *.npz
 *.onnx
+*.zip
+*.log
 
 # Credentials and local configuration
 .env
@@ -50,4 +47,3 @@ build/
 dist/
 .dist/
 *.egg-info/
-venv/

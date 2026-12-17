@@ -10,14 +10,9 @@ dependencies = [
     "polars",
     "pandas",
     "duckdb",
-    "pyarrow",
-    "statsmodels",
     "scikit-learn",
-    "xgboost",
-    "lightgbm",
     "matplotlib",
-    "plotly",
 ]
 
 [project.optional-dependencies]
-notebooks = ["jupyterlab", "ipykernel"]
+notebooks = ["jupyterlab", "ipykernel", "nbformat", "Pillow", "mistune"]

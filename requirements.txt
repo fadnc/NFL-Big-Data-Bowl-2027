@@ -3,12 +3,10 @@ scipy
 polars
 pandas
 duckdb
-pyarrow
-statsmodels
 scikit-learn
-xgboost
-lightgbm
 matplotlib
-plotly
 jupyterlab
 ipykernel
+nbformat
+Pillow
+mistune
